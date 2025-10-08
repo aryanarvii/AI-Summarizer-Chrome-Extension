@@ -5,6 +5,7 @@ A Chrome extension that uses Google's Gemini API to summarize articles on web pa
 ---
 
 ## 🔗 Live Demo
+Live Demo Video: https://drive.google.com/file/d/1zJ-SKpPDLb65e3lKR58q-xGsI3lk6w6X/view?usp=sharing
 
 You can explore the extension's interface directly in your browser:
 
